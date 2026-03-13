@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+coverage/
+frontend/dist/
+
+# Editor settings
+.idea/
+.vscode/
